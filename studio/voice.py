@@ -2,20 +2,21 @@ import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin")
 # text, gap after (s, final time)
-L=[("In this town, everybody gets a new job every single morning.",.3),
-("You just open your front door, and there's a hat.",.4),
-("Yesterday, my dentist was a plumber.",.3),
-("He brought the plunger.",.55),
-("My grandma got to fly an airplane.",.3),
-("She parked it at the grocery store.",.5),
-("Then this morning, my dad got a backpack.",.35),
-("He had to go to third grade.",.35),
-("He cried at drop-off.",.5),
-("And my hat? I was the mayor.",.4),
-("So I made one new law. No more homework!",.35),
-("The whole town went crazy.",.6),
-("But then my dad came home, and he was furious.",.45),
-("He already finished his.",1.5)]
+L=[("In this town, everyone plays Roblox except me.",.35),
+("My teacher plays it during math.",.35),
+("My grandma runs a pizza shop in there.",.3),
+("She fired my dad.",.55),
+("Even our dog plays.",.3),
+("He's level ninety.",.55),
+("Then last night, the Wi-Fi went out.",.5),
+("The whole town came outside.",.4),
+("But they forgot how to walk. They just jumped everywhere.",.4),
+("My grandma jumped over a house.",.6),
+("So I taught everybody how to play tag.",.35),
+("It was the best night ever.",.5),
+("Then the Wi-Fi came back.",.9),
+("And why don't I play?",.45),
+("I'm grounded till Friday.",1.6)]
 sr=24000; T=.12; out=[np.zeros(int(T*sr))]; tl=[]
 for t,g in L:
     a,_=k.create(t,voice="am_adam",speed=1.0,lang="en-us")

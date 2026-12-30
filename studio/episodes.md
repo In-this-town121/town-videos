@@ -22,10 +22,12 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 - swap jobs every morning (`new-job-every-morning.mp4`)
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
+- everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`): being posted right now from the owner's chat on 2026-12-30, do not post it again
+
 ## Ideas not made yet (In this town...)
 
 1. your shadow does what you really want to do
-2. it rains whatever you're craving
+2. it rains whatever you're craving (script and shots drafted in `drafts/food-rain/`, test frames not checked, needs new sounds)
 3. the oldest person has to go to school
 4. everyone can hear the song stuck in your head (made-up hums only, no real songs)
 5. nobody is allowed to say "I'm bored"

@@ -12,7 +12,7 @@ Short vertical cartoons (1080x1920, 25 to 40 seconds, 30 fps) for TikTok @korbsf
 - The opening shot carries a two-line title for the first 1.7 seconds, so it works as the cover.
 - Cast: the kid (orange hoodie, curly hair), mom (teal, bun), dad (red, moustache), grandma, the dog, the neighbors.
 
-## Files (example: the job swap episode)
+## Files (example: the Roblox episode)
 
 - `voice.py`: script lines and pauses. Writes `voice.wav` and `tl.json` (line timings).
 - `main.js`: the 3D kit (people, houses, rooms, pets, props) followed by one `shot(start, end, make)` per line. `B(i)` is the start of line i, `T0(i, 'word')` is when a word is said.

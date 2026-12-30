@@ -29,22 +29,36 @@ def cheer(t,d,g=.5):s=nz(d,500,2600);u=tt(d);put(X,t,s*np.sin(np.pi*u/d)**.6*(1+
 def prop(t,d,g=.25):u=tt(d);put(X,t,(np.sign(np.sin(2*np.pi*46*u))*.5+np.sin(2*np.pi*92*u))*np.minimum(1,(d-u)*8)*np.minimum(1,u*8),g)
 # sound effects only: the user does not want background music
 S=lambda i:TL[i]['s'];E=lambda i:TL[i]['e']
-pop(.15);h=at(1,"there's")+.1;whoosh(h-.25,.25,.4);thud(h);thud(h+.29,.4)
-p=at(3,'plunger');whoosh(p-.3,.3,.5)
-for i in range(3):put(X,p+i*.33,sweep(700,160,.1),.6);put(X,p+.14+i*.33,sweep(200,900,.06),.4)
-prop(S(4)-.1,E(4)-S(4)+.35);whoosh(S(5)-.1,.8,.5);prop(S(5)-.1,.8);thud(S(5)+.7,1.2);put(X,S(5)+.72,nz(.3,1500,7000)*np.exp(-tt(.3)*12),.5)
-pop(S(6)+.9);pop(S(7)+.3)
-for i in range(4):u=tt(.28);put(X,S(8)+.05+i*.36,np.sin(2*np.pi*np.cumsum(520-200*u/.28+25*np.sin(2*np.pi*13*u))/sr)*np.sin(np.pi*u/.28),.16)
-m=at(9,'I was');whoosh(m-.2,.25,.4);thud(m+.1)
-for i,n in enumerate((79,83,86)):put(X,m+.2+i*.08,mar(n,.5),.22)
-n=at(10,'No more');thud(n);cheer(n+.2,1.4,.35);cheer(S(11)-.2,E(11)-S(11)+.8,.65)
-for i in range(6):pop(S(11)+i*.2)
-whoosh(S(12)-.1,.3,.5);thud(S(12)+.05,1.1)
-for i in range(6):thud(S(12)+.35+i*.24,.6)
-put(X,S(13)-.02,nz(.18,2500,9000)*np.exp(-tt(.18)*14),.6)
+pop(.15)
+def blip(t,m=84,g=.12):put(X,t,mar(m,.12),g)
+def tap(a,b,g=.09):
+    k=0
+    while a<b:blip(a,[84,88,91,86][k%4],g);a+=.13;k+=1
+def coin(t):put(X,t,mar(88,.15),.2);put(X,t+.07,mar(93,.35),.22)
+def arp(t,ns,g=.22,d=.08):
+    for i,n in enumerate(ns):put(X,t+i*d,mar(n,.5),g)
+def boing(t,g=.3):put(X,t,sweep(180,620,.16),g)
+tap(.4,at(0,'except')-.1);tap(S(1),E(1))
+for q in(.1,.5,.95,1.4):coin(S(2)+q)
+fi=at(3,'fired');thud(fi,.8);whoosh(fi+.42,.5,.6);thud(fi+.45,1)
+tap(S(4),E(4));n=at(5,'level');arp(n,(79,83,86,91));cheer(n,.9,.25)
+tap(S(6),at(6,'went')-.05);w=at(6,'went');put(X,w,sweep(700,70,.55),.4);thud(w,1)
+for i in range(5):put(X,S(7)+i*.13,nz(.05,300,1500)*np.exp(-tt(.05)*50),.4);thud(S(7)+.07+i*.17,.35)
+j0=at(8,'They just')
+for i in range(6):
+    if j0+i*.2244*2/2<E(8)+.3:boing(j0+i*.22,.16+.05*(i%2))
+jp=at(9,'jumped')-.1;boing(jp,.55);whoosh(jp+.1,1,.45);thud(jp+1.25,1.4)
+t0=at(10,'how to');pop(t0);thud(t0,.6)
+cheer(S(11)-.1,E(11)-S(11)+.45,.5)
+for i in range(4):thud(S(11)+i*.3,.4);put(X,S(11)+.1+i*.3,nz(.35,900,6000)*np.exp(-tt(.35)*12),.25)
+arp(at(12,'came'),(76,81,88),.26,.09)
+for i in range(5):whoosh(E(12)+.05+i*.05,.3,.5)
+for i in range(3):
+    for q in range(3):u=tt(.045);put(X,S(13)-.1+i*.42+q*.06,np.sin(2*np.pi*4300*u)*np.sin(np.pi*u/.045),.05)
+thud(at(14,'grounded'),1)
 for i,q in enumerate((72,71,70,69)):
     u=tt(.24 if i<3 else .6);f=hz(q-12)*(1+.012*np.sin(2*np.pi*6*u));ph=2*np.pi*np.cumsum(f)/sr
-    put(X,E(13)+.2+i*.24,(np.sin(ph)+.5*np.sin(2*ph)+.3*np.sin(3*ph))*np.minimum(1,u*60)*np.minimum(1,(u[-1]-u)*20),.17)
+    put(X,E(14)+.25+i*.24,(np.sin(ph)+.5*np.sin(2*ph)+.3*np.sin(3*ph))*np.minimum(1,u*60)*np.minimum(1,(u[-1]-u)*20),.17)
 r=np.sqrt(sosfilt(butter(1,5,fs=sr,output='sos'),V**2).clip(0));duck=1-.5*np.clip(r/.08,0,1)
 mix=V*.95+Mu*.55*duck+X*.42*(1-.25*np.clip(r/.08,0,1));mix[-2400:]*=np.linspace(1,0,2400)
 mix=np.tanh(mix*1.05);st=np.stack([mix,mix],1);sf.write("mix.wav",st/abs(st).max()*.95,sr)
