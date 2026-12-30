@@ -13,14 +13,13 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 
 - 2026-12-30: only 100 words a day (BTmr2SIYmMI, no-music version)
 - 2026-12-30: every pet gets one sentence (Y1ootdxt4i8, no-music version)
+- 2026-12-30: everyone plays Roblox except me: the owner is uploading this one by hand, do not upload it
 
 ## Waiting for YouTube
 
 Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific).
 
-- everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`)
-  Title: In this town, everyone plays Roblox except me 😭 #shorts
-  Description: Everyone in this town plays Roblox except me. Then the Wi-Fi went out.
+(none)
 
 ## Ready, not posted
 
