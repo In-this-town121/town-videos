@@ -11,10 +11,11 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 ## Posted on YouTube (always made for kids, public)
 
 - 2026-12-30: only 100 words a day (BTmr2SIYmMI, no-music version)
+- 2026-12-30: every pet gets one sentence (Y1ootdxt4i8, no-music version)
 
 ## Waiting for YouTube
 
-- every pet gets one sentence: a one-time retry in the original chat is set for 2:12 AM Central on 2026-12-30. Check the YouTube upload history before uploading `every-pet-gets-one-sentence-no-music.mp4`, so it does not go up twice.
+(none)
 
 ## Ready, not posted
 
