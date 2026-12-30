@@ -26,6 +26,7 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
 ## Ready, not posted
 
 - swap jobs every morning (`new-job-every-morning.mp4`)
+  HOLD: the owner is uploading this one to TikTok by hand on 2026-12-31 as a views test, do not post it
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
 
