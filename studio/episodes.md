@@ -27,6 +27,17 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
 
+## Waiting for the owner's OK (do not post these from the daily run)
+
+- behind the sky, part 2 (`behind-the-sky-part-2.mp4`, files in `behind-the-sky/`)
+  Caption: PART 2: did you swipe? 👀 who's behind YOUR sky? #inthistown #newyearseve #storytime
+
+## Series: behind the sky
+
+- Part 1 (on TikTok 2026-12-29): everybody drops at 11:59 on New Year's Eve. The teal-shirt guy stays awake, a janitor comes out of a door in the sky, unplugs the moon and changes the year to 2027. His one rule is don't look behind the sky. The guy looks, sees the viewer, and yells "don't".
+- Part 2: "don't swipe". The town turns off when a viewer swipes. This viewer stays, so it finally hits midnight. Janitor asks "who's behind your sky?" and a light opens above him.
+- Part 3 idea: find out who is behind the viewer's sky, using the best guess from the comments.
+
 ## Ideas not made yet (In this town...)
 
 1. your shadow does what you really want to do
