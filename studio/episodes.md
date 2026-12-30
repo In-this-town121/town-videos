@@ -7,6 +7,7 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 - 2026-12-29: every lie adds a floor (posted by the account owner)
 - 2026-12-29: every pet gets one sentence (`every-pet-gets-one-sentence.mp4`)
 - 2026-12-29: only 100 words a day (`only-100-words-a-day.mp4`)
+- 2026-12-30: everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`), made and posted from chat, counts as 1 of the 5 for that day
 
 ## Posted on YouTube (always made for kids, public)
 
@@ -15,14 +16,17 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 
 ## Waiting for YouTube
 
-(none)
+Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific).
+
+- everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`)
+  Title: In this town, everyone plays Roblox except me 😭 #shorts
+  Description: Everyone in this town plays Roblox except me. Then the Wi-Fi went out.
 
 ## Ready, not posted
 
 - swap jobs every morning (`new-job-every-morning.mp4`)
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
-- everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`): being posted right now from the owner's chat on 2026-12-30, do not post it again
 
 ## Ideas not made yet (In this town...)
 
