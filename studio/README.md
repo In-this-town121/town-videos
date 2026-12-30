@@ -1,6 +1,6 @@
 # In This Town: how each video gets made
 
-Short vertical cartoons (1080x1920, 25 to 40 seconds, 30 fps) for TikTok @korbsfromtown.
+Short vertical cartoons (1080x1920, 25 to 40 seconds, 30 fps) for TikTok @korbsfromtown and the owner's YouTube channel.
 
 ## House rules
 
