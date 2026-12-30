@@ -1,0 +1,50 @@
+import numpy as np,soundfile as sf
+from scipy.signal import resample_poly,butter,sosfilt
+import json
+TL=json.load(open('tl.json'))['lines']
+def at(i,w):
+    x=TL[i];return x['s']+(x['e']-x['s'])*x['text'].index(w)/len(x['text'])
+sr=48000;D=int(json.load(open('tl.json'))['dur']*30)/30;N=int(D*sr);v,_=sf.read("voice.wav");v=resample_poly(v,2,1);V=np.zeros(N);V[:min(N,len(v))]=v[:N]
+rng=np.random.default_rng(3);X=np.zeros(N);Mu=np.zeros(N)
+def put(B,t,s,g=1):
+    i=int(t*sr);n=min(len(s),N-i)
+    if n>0:B[i:i+n]+=s[:n]*g
+tt=lambda d:np.arange(int(d*sr))/sr
+hz=lambda m:440*2**((m-69)/12)
+def mar(m,d=.45):
+    t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.35*np.sin(2*np.pi*f*3.93*t)*np.exp(-t*30))*np.exp(-t*8)*np.minimum(1,t*400)
+def bass(m,d=.35):
+    t=tt(d);f=hz(m);return (np.sin(2*np.pi*f*t)+.3*np.sin(4*np.pi*f*t))*np.exp(-t*6)*np.minimum(1,t*200)
+def nz(d,lo,hi):return sosfilt(butter(2,[lo,hi],'band',fs=sr,output='sos'),rng.normal(size=int(d*sr)))
+def sweep(a,b,d):
+    t=tt(d);f=a*(b/a)**(t/d);return np.sin(2*np.pi*np.cumsum(f)/sr)*np.sin(np.pi*np.minimum(1,t/d))**.5
+def pop(t,k=0):
+    put(X,t,sweep(170*2**(k/12),620*2**(k/12),.17),.5);u=tt(.3);put(X,t+.12,np.sin(2*np.pi*(60*u+60*(1-np.exp(-u*30))/30))*np.exp(-u*14),.9);put(X,t+.12,nz(.06,900,5000)*np.exp(-tt(.06)*60),.5)
+
+
+def pop(t):put(X,t,sweep(400,900,.08),.35)
+def whoosh(t,d,g=.5):s=nz(d,300,2500);put(X,t,s*np.sin(np.pi*tt(d)/d)**2,g)
+def thud(t,g=1.):u=tt(.3);put(X,t,np.sin(2*np.pi*(55*u+60*(1-np.exp(-u*30))/30))*np.exp(-u*14),g);put(X,t,nz(.05,800,4000)*np.exp(-tt(.05)*60),.4*g)
+def cheer(t,d,g=.5):s=nz(d,500,2600);u=tt(d);put(X,t,s*np.sin(np.pi*u/d)**.6*(1+.4*np.sin(2*np.pi*7*u)),g)
+def prop(t,d,g=.25):u=tt(d);put(X,t,(np.sign(np.sin(2*np.pi*46*u))*.5+np.sin(2*np.pi*92*u))*np.minimum(1,(d-u)*8)*np.minimum(1,u*8),g)
+# sound effects only: the user does not want background music
+S=lambda i:TL[i]['s'];E=lambda i:TL[i]['e']
+pop(.15);h=at(1,"there's")+.1;whoosh(h-.25,.25,.4);thud(h);thud(h+.29,.4)
+p=at(3,'plunger');whoosh(p-.3,.3,.5)
+for i in range(3):put(X,p+i*.33,sweep(700,160,.1),.6);put(X,p+.14+i*.33,sweep(200,900,.06),.4)
+prop(S(4)-.1,E(4)-S(4)+.35);whoosh(S(5)-.1,.8,.5);prop(S(5)-.1,.8);thud(S(5)+.7,1.2);put(X,S(5)+.72,nz(.3,1500,7000)*np.exp(-tt(.3)*12),.5)
+pop(S(6)+.9);pop(S(7)+.3)
+for i in range(4):u=tt(.28);put(X,S(8)+.05+i*.36,np.sin(2*np.pi*np.cumsum(520-200*u/.28+25*np.sin(2*np.pi*13*u))/sr)*np.sin(np.pi*u/.28),.16)
+m=at(9,'I was');whoosh(m-.2,.25,.4);thud(m+.1)
+for i,n in enumerate((79,83,86)):put(X,m+.2+i*.08,mar(n,.5),.22)
+n=at(10,'No more');thud(n);cheer(n+.2,1.4,.35);cheer(S(11)-.2,E(11)-S(11)+.8,.65)
+for i in range(6):pop(S(11)+i*.2)
+whoosh(S(12)-.1,.3,.5);thud(S(12)+.05,1.1)
+for i in range(6):thud(S(12)+.35+i*.24,.6)
+put(X,S(13)-.02,nz(.18,2500,9000)*np.exp(-tt(.18)*14),.6)
+for i,q in enumerate((72,71,70,69)):
+    u=tt(.24 if i<3 else .6);f=hz(q-12)*(1+.012*np.sin(2*np.pi*6*u));ph=2*np.pi*np.cumsum(f)/sr
+    put(X,E(13)+.2+i*.24,(np.sin(ph)+.5*np.sin(2*ph)+.3*np.sin(3*ph))*np.minimum(1,u*60)*np.minimum(1,(u[-1]-u)*20),.17)
+r=np.sqrt(sosfilt(butter(1,5,fs=sr,output='sos'),V**2).clip(0));duck=1-.5*np.clip(r/.08,0,1)
+mix=V*.95+Mu*.55*duck+X*.42*(1-.25*np.clip(r/.08,0,1));mix[-2400:]*=np.linspace(1,0,2400)
+mix=np.tanh(mix*1.05);st=np.stack([mix,mix],1);sf.write("mix.wav",st/abs(st).max()*.95,sr)
