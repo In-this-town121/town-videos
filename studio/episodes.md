@@ -9,6 +9,7 @@ Add a line under Posted right after each post, and push it, so nothing goes up t
 - 2026-12-29: only 100 words a day (`only-100-words-a-day.mp4`)
 - 2026-12-30: everyone plays Roblox except me (`everyone-plays-roblox-except-me.mp4`), made and posted from chat, counts as 1 of the 5 for that day
 - 2026-12-30: behind the sky, part 2 (`behind-the-sky-part-2.mp4`), posted from chat, also counts as 1 of the 5 for that day. Not on YouTube: the owner only asked for TikTok, so do not upload it there unless they ask
+- 2026-12-30: every lie adds a floor, part 2 (`every-lie-adds-a-floor-part-2.mp4`), posted from chat, also counts as 1 of the 5 for that day (3 posted so far). Not on YouTube: the owner only asked for TikTok
 
 ## Posted on YouTube (always made for kids, public)
 
@@ -27,11 +28,6 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
 - swap jobs every morning (`new-job-every-morning.mp4`)
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
-
-## Waiting for the owner's OK (do not post these from the daily run)
-
-- every lie adds a floor, part 2 (`every-lie-adds-a-floor-part-2.mp4`, files in `every-lie-adds-a-floor/`)
-  Caption: PART 2: what else is the dog lying about? 🐶🌙 #inthistown #storytime #animation
 
 ## Series: every lie adds a floor
 
