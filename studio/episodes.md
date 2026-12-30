@@ -28,6 +28,17 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
 
+## Waiting for the owner's OK (do not post these from the daily run)
+
+- every lie adds a floor, part 2 (`every-lie-adds-a-floor-part-2.mp4`, files in `every-lie-adds-a-floor/`)
+  Caption: PART 2: what else is the dog lying about? 🐶🌙 #inthistown #storytime #animation
+
+## Series: every lie adds a floor
+
+- Part 1: the kid clicked yes on 40 pages of terms and conditions, and the house ends at 43 floors.
+- Part 2: the 43-floor house hits the moon. Telling the truth removes floors, so they get back to 1. Mom asks who broke the moon, the dog (with moon in his mouth) shakes his head, and the dog house grows.
+- Part 3 idea: what else the dog is lying about, using the best guess from the comments.
+
 ## Series: behind the sky
 
 - Part 1 (on TikTok 2026-12-29): everybody drops at 11:59 on New Year's Eve. The teal-shirt guy stays awake, a janitor comes out of a door in the sky, unplugs the moon and changes the year to 2027. His one rule is don't look behind the sky. The guy looks, sees the viewer, and yells "don't".
