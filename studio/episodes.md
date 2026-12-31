@@ -30,6 +30,11 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
   Caption: what job would you be terrible at? 😭 #inthistown #storytime #animation
 
 
+## Waiting for the owner's OK (do not post these from the daily run)
+
+- it rains whatever you're craving (`it-rains-what-you-crave.mp4`, files in `food-rain/`)
+  Caption: what would it rain on your town? 🍝🥦 #inthistown #storytime #animation
+
 ## Series: every lie adds a floor
 
 - Part 1: the kid clicked yes on 40 pages of terms and conditions, and the house ends at 43 floors.
@@ -45,7 +50,6 @@ Windsor's current plan allows 1 YouTube upload a day (resets at midnight Pacific
 ## Ideas not made yet (In this town...)
 
 1. your shadow does what you really want to do
-2. it rains whatever you're craving (script and shots drafted in `drafts/food-rain/`, test frames not checked, needs new sounds)
 3. the oldest person has to go to school
 4. everyone can hear the song stuck in your head (made-up hums only, no real songs)
 5. nobody is allowed to say "I'm bored"

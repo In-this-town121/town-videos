@@ -2,9 +2,10 @@ import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin")
 # text, gap after (s, final time)
-L=[("In this town, it rains whatever you're craving.",.3),
+L=[("It rained spaghetti, and now my dad is missing!",.35),
+("In this town, it rains whatever you're craving.",.3),
 ("So nobody owns an umbrella. We all carry forks.",.45),
-("On Monday, it rained pancakes.",.3),
+("On Monday, it was pancakes.",.3),
 ("The mailman brought syrup.",.5),
 ("Then my dad wanted spaghetti.",.35),
 ("It took us two days to find him.",.55),
